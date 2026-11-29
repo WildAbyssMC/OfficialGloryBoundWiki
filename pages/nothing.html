@@ -1,0 +1,33 @@
+<section class="wiki-page">
+
+    <!-- Breadcrumb -->
+    <nav class="wiki-breadcrumb" aria-label="Breadcrumb">
+        <a href="#" onclick="loadPage('pages/home.html'); return false;">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Not found</span>
+    </nav>
+
+    <!-- Title -->
+    <div class="wiki-title-row">
+        <span class="title-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" x2="12" y1="8" y2="12"></line>
+                <line x1="12" x2="12.01" y1="16" y2="16"></line>
+            </svg>
+        </span>
+        <h1 class="wiki-title">Nothing here&hellip;</h1>
+    </div>
+
+    <!-- Message -->
+    <div class="wiki-panel wiki-panel-pad">
+        <p class="wiki-body">
+            This page doesn't exist or couldn't be loaded. It may still be under construction.
+        </p>
+        <p class="nothing-detail" data-error-detail></p>
+        <button type="button" class="gb-button" onclick="loadPage('pages/home.html')">Back to home</button>
+    </div>
+
+</section>

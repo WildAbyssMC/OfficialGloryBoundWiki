@@ -1,0 +1,842 @@
+<!--
+    GloryBound Wiki - index.html 
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Discord / Open Graph Embed -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="GloryBound Wiki">
+    <meta property="og:title" content="GloryBound Wiki">
+    <meta property="og:description"
+        content="Your complete guide to GloryBound. Explore classes, armor, weapons, game modes, trials, raids, PvP, and Ascension.">
+    <meta property="og:url" content="https://gloryboundwiki.pages.dev/">
+    <meta property="og:image" content="https://gloryboundwiki.pages.dev/images/discord-preview.png">
+
+    <!-- Embed Appearance -->
+    <meta name="theme-color" content="#8B5CF6">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GloryBound Wiki">
+    <meta name="twitter:description" content="Your complete guide to GloryBound.">
+    <meta name="twitter:image" content="https://gloryboundwiki.pages.dev/images/discord-preview.png">
+    <title>GloryBound Wiki</title>
+    <link rel="shortcut icon" href="images/glorybound-favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Rubik:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/pages.css">
+    <link rel="icon" href="/glorybound-favicon.svg" type="image/svg+xml" />
+</head>
+
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-top">
+
+            <!-- Logo -->
+            <a class="logo" href="#" onclick="loadPage('/pages/home.html'); return false;">
+                <span class="logo-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="M10 18v-7"></path>
+                        <path
+                            d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z">
+                        </path>
+                        <path d="M14 18v-7"></path>
+                        <path d="M18 18v-7"></path>
+                        <path d="M3 22h18"></path>
+                        <path d="M6 18v-7"></path>
+                    </svg>
+                </span>
+                <span class="logo-text">GloryBound <span>Wiki</span></span>
+            </a>
+
+            <div class="header-actions">
+
+                <!-- Search (desktop) -->
+                <form class="search" role="search">
+                    <label class="gb-frame">
+                        <span class="sr-only">Search the wiki</span>
+                        <span class="gb-frame-inner">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <path d="m21 21-4.34-4.34"></path>
+                                <circle cx="11" cy="11" r="8"></circle>
+                            </svg>
+                            <input type="search" name="q" placeholder="Search the wiki..." />
+                        </span>
+                    </label>
+                    <button type="submit" class="gb-button">Search</button>
+                </form>
+
+                <!-- Mobile menu toggle -->
+                <button type="button" class="gb-frame menu-toggle" id="menuToggle" aria-expanded="false"
+                    aria-controls="mainNav" aria-label="Open menu">
+                    <span class="gb-frame-inner">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M4 5h16"></path>
+                            <path d="M4 12h16"></path>
+                            <path d="M4 19h16"></path>
+                        </svg>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Main navigation -->
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+            <ul>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/home.html'); return false;">Home</a></li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/classes.html'); return false;">Classes</a>
+                </li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/skilltree.html'); return false;">Skill
+                        Tree</a></li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/armor.html'); return false;">Armor</a></li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/weapons.html'); return false;">Weapons</a>
+                </li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/gamemodes.html'); return false;">Game
+                        Modes</a></li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/survival.html'); return false;">Survival</a>
+                </li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/trials.html'); return false;">Trials</a></li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/raids.html'); return false;">Raids</a></li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/pvp.html'); return false;">PvP</a></li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/ascension.html'); return false;">Ascension</a>
+                </li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/codes.html'); return false;">Codes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="content" class="container site-content">
+        <section class="wiki-page" id="loading">
+            <!-- Title -->
+            <div class="wiki-title-row">
+                <span class="title-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" x2="12" y1="8" y2="12"></line>
+                        <line x1="12" x2="12.01" y1="16" y2="16"></line>
+                    </svg>
+                </span>
+                <h1 class="wiki-title">Loading&hellip;</h1>
+            </div>
+
+            <!-- Message -->
+            <div class="wiki-panel wiki-panel-pad">
+                <p class="wiki-body">
+                    Page is loading...
+                </p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            GloryBound &copy; 2026 &ndash;
+            <a href="#" onclick="loadPage('/pages/credits.html'); return false;">Credits to the developers and
+                helpers</a>
+        </div>
+    </footer>
+
+    <script>
+
+        // Store the loading screen template
+        const loadingElement = document.getElementById('loading');
+        const loadingMarkup = loadingElement.outerHTML;
+
+        let currentRequest = 0;
+
+        // Marks the nav link that points at `url` as the current page
+        function setActiveNav(url) {
+            const page = String(url || '').replace(/^\//, '');
+            document.querySelectorAll('.nav-link').forEach(a => {
+                const m = /loadPage\('([^']*)'\)/.exec(a.getAttribute('onclick') || '');
+                const current = m && m[1].replace(/^\//, '') === page;
+                if (current) a.setAttribute('aria-current', 'page');
+                else a.removeAttribute('aria-current');
+            });
+        }
+
+        // Page loader
+        async function loadPage(url) {
+            const main = document.getElementById('content');
+            const requestId = ++currentRequest;
+
+            // Show loading screen
+            main.innerHTML = loadingMarkup;
+
+            try {
+                const res = await fetch(url);
+
+                if (!res.ok) {
+                    throw new Error(res.status + ' ' + res.statusText);
+                }
+
+                const html = await res.text();
+
+                // Prevent an older request from replacing a newer page
+                if (requestId !== currentRequest) return;
+
+                // Display requested page
+                main.innerHTML = html;
+                setActiveNav(url);
+
+                // Scroll to the top
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+
+            } catch (err) {
+                // Ignore errors from outdated requests
+                if (requestId !== currentRequest) return;
+
+                const detail = url + ' – ' + err.message;
+                setActiveNav(null);
+
+                try {
+                    const res = await fetch('pages/nothing.html');
+
+                    if (!res.ok) {
+                        throw new Error(res.status + ' ' + res.statusText);
+                    }
+
+                    const html = await res.text();
+
+                    if (requestId !== currentRequest) return;
+
+                    main.innerHTML = html;
+
+                    const errorElement = main.querySelector('[data-error="detail"], [data-error-detail]');
+
+                    if (errorElement) {
+                        errorElement.textContent = detail;
+                    }
+
+                } catch {
+                    if (requestId !== currentRequest) return;
+
+                    main.innerHTML = `
+                <p class="load-error">
+                    Could not load ${detail}
+                </p>
+            `;
+                }
+            }
+        }
+
+        // Mobile menu toggle
+        const header = document.getElementById('siteHeader');
+        const menuToggle = document.getElementById('menuToggle');
+
+        menuToggle.addEventListener('click', () => {
+            const open = header.classList.toggle('is-open');
+
+            menuToggle.setAttribute('aria-expanded', open);
+            menuToggle.setAttribute(
+                'aria-label',
+                open ? 'Close menu' : 'Open menu'
+            );
+        });
+
+        // Click-to-copy for any element with a data-copy attribute (used on the Codes page)
+        document.addEventListener('click', async (e) => {
+            const btn = e.target.closest('[data-copy]');
+            if (!btn) return;
+
+            const text = btn.dataset.copy;
+            try {
+                await navigator.clipboard.writeText(text);
+            } catch {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                ta.remove();
+            }
+
+            const hint = btn.querySelector('.code-hint');
+            btn.classList.add('copied');
+            if (hint) hint.textContent = 'Copied!';
+            setTimeout(() => {
+                btn.classList.remove('copied');
+                if (hint) hint.textContent = 'Click to copy';
+            }, 1500);
+        });
+
+        // Armor set modal data & handlers (images stored under images/armor/)
+        const ARMOR_DATA = {
+            "caelifer": {
+                name: "Caelifer",
+                ilvl: "Item Level 460 · 4 Pieces",
+                images: [
+                    "",
+                    "images/armor/Caelifer chest.png",
+                    "images/armor/Caelifer gloves.png",
+                    "images/armor/Caelifer legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "empyrean": {
+                name: "Empyrean",
+                ilvl: "Item Level 460 · 4 Pieces",
+                images: [
+                    "images/armor/empyrean helmet.png",
+                    "images/armor/empyrean chest.png",
+                    "images/armor/empyrean gloves.png",
+                    "images/armor/empyrean legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "devotio": {
+                name: "Devotio",
+                ilvl: "Item Level 400 · 4 Pieces",
+                images: [
+                    "images/armor/Devotio helmet.png",
+                    "images/armor/Devotio chest.png",
+                    "images/armor/Devotio gloves.png",
+                    "images/armor/Devotio legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "dirae": {
+                name: "Dirae",
+                ilvl: "Item Level 400 · 4 Pieces",
+                images: ["", "", "", ""],
+                stats: ["Stats pending from in-game"]
+            },
+            "imperators-regalia": {
+                name: "Imperator's regalia",
+                ilvl: "Item Level 400 · 4 Pieces",
+                images: [
+                    "images/armor/imperator reglia helmet.png",
+                    "images/armor/imperator reglia chest.png",
+                    "images/armor/imperator reglia gloves.png",
+                    "images/armor/Imperator legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "dis-pater": {
+                name: "Dis Pater",
+                ilvl: "Item Level 350 · 4 Pieces",
+                images: [
+                    "images/armor/dis pater helmet.png",
+                    "images/armor/dis pater chest.png",
+                    "images/armor/dis pater gloves.png",
+                    "images/armor/dis pater legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "jupiter-tonans": {
+                name: "Jupiter Tonans",
+                ilvl: "Item Level 350 · 4 Pieces",
+                images: [
+                    "images/armor/Jupiter tonans helmet.png",
+                    "images/armor/Jupiter tonans chest.png",
+                    "",
+                    "images/armor/Jupiter tonans legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "luna-noctiluca": {
+                name: "Luna Noctiluca",
+                ilvl: "Item Level 350 · 4 Pieces",
+                images: [
+                    "images/armor/Luna Noctilluca Helmet.png",
+                    "images/armor/Luna Noctilluca chest.png",
+                    "images/armor/Luna Noctilluca gloves.png",
+                    "images/armor/Luna Noctilluca legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "mercurius": {
+                name: "Mercurius",
+                ilvl: "Item Level 350 · 4 Pieces",
+                images: ["", "", "", ""],
+                stats: ["Stats pending from in-game"]
+            },
+            "sol-invictus": {
+                name: "Sol Invictus",
+                ilvl: "Item Level 350 · 4 Pieces",
+                images: [
+                    "images/armor/Sol Invictus helmet.png",
+                    "images/armor/Sol Invictus chest.png",
+                    "images/armor/Sol Invictus gloves.png",
+                    "images/armor/Sol Invictus legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "bellator": {
+                name: "Bellator",
+                ilvl: "Item Level 300 · 4 Pieces",
+                images: ["", "", "", ""],
+                stats: ["Stats pending from in-game"]
+            },
+            "bellona": {
+                name: "Bellona",
+                ilvl: "Item Level 300 · 4 Pieces",
+                images: ["", "", "", ""],
+                stats: ["Stats pending from in-game"]
+            },
+            "crupellarius-iron": {
+                name: "Crupellarius' Iron",
+                ilvl: "Item Level 300 · 4 Pieces",
+                images: [
+                    "images/armor/Crupollarius helmet.png",
+                    "images/armor/Crupollarius chest.png",
+                    "images/armor/Crupollarius gloves.png",
+                    "images/armor/Crupollarius legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "diamachaerus-twin-steel": {
+                name: "Diamachaerus' Twin Steel",
+                ilvl: "Item Level 300 · 4 Pieces",
+                images: [
+                    "images/armor/Dimachaerus helmet.png",
+                    "images/armor/Dimachaerus chest.png",
+                    "images/armor/Dimachaerus gloves.png",
+                    "images/armor/Dimachaerus legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "junonian-regalia": {
+                name: "Junonian Regalia",
+                ilvl: "Item Level 300 · 4 Pieces",
+                images: [
+                    "images/armor/junonian regalla helmet.png",
+                    "images/armor/junonian regalla  chest.png",
+                    "images/armor/junonian regalla gloves.png",
+                    "images/armor/junonian regalla legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "triumphators-regalia": {
+                name: "Triumphator's Regalia",
+                ilvl: "Item Level 300 · 4 Pieces",
+                images: [
+                    "images/armor/Triumphator regalia helmet.png",
+                    "images/armor/Triumphator regalia chest.png",
+                    "images/armor/Triumphator regalia gloves.png",
+                    "images/armor/Triumphator regalia  legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "vulcans-forge": {
+                name: "Vulcan's Forge",
+                ilvl: "Item Level 300 · 4 Pieces",
+                images: [
+                    "images/armor/vulcans forge helmet.png",
+                    "images/armor/vulcans forge chest.png",
+                    "images/armor/vulcans forge gloves.png",
+                    "images/armor/vulcans forge legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "champions-regalia": {
+                name: "Champion's Regalia",
+                ilvl: "Item Level 250 · 4 Pieces",
+                images: [
+                    "images/armor/Champions regalla helmet.png",
+                    "images/armor/Champions regalla chest.png",
+                    "images/armor/Champions regalla  gloves.png",
+                    "images/armor/Champions regalla legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "lapis-guard-of-aegyptus": {
+                name: "Lapis Guard of Aegyptus",
+                ilvl: "Item Level 250 · 4 Pieces",
+                images: [
+                    "images/armor/Lapis guard of aegyptus helmet.png",
+                    "images/armor/Lapis guard of aegyptus chest.png",
+                    "images/armor/Lapis guard of aegyptus gloves.png",
+                    "images/armor/Lapis guard of aegyptus legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "parthian-cataphract": {
+                name: "Parthian Cataphract",
+                ilvl: "Item Level 250 · 4 Pieces",
+                images: [
+                    "images/armor/porthlan cataphract helmet.png",
+                    "images/armor/porthlan cataphract chest.png",
+                    "images/armor/porthlan cataphract gloves.png",
+                    "images/armor/porthlan cataphract legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "praetorian-guard": {
+                name: "Praetorian Guard",
+                ilvl: "Item Level 250 · 4 Pieces",
+                images: [
+                    "images/armor/praetorian guard helmet.png",
+                    "images/armor/praetorian guard chest.png",
+                    "images/armor/praetorian guard gloves.png",
+                    "images/armor/praetorian guard legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "provocators-eagle": {
+                name: "Provocator's Eagle",
+                ilvl: "Item Level 250 · 4 Pieces",
+                images: [
+                    "images/armor/Provocator eagle helmet.png",
+                    "images/armor/Provocator eagle chest.png",
+                    "",
+                    "images/armor/Provocator eagle legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "secutors-pursuit": {
+                name: "Secutor's Pursuit",
+                ilvl: "Item Level 250 · 4 Pieces",
+                images: [
+                    "images/armor/socuters pursuit helmet.png",
+                    "images/armor/socuters pursuit chest.png",
+                    "images/armor/socuters pursuit gloves.png",
+                    "images/armor/socuters pursuit legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "centurions-command": {
+                name: "Centurion's Command",
+                ilvl: "Item Level 200 · 4 Pieces",
+                images: [
+                    "images/armor/centurions command helmet.png",
+                    "images/armor/centurions command chest.png",
+                    "images/armor/centurions command gloves.png",
+                    "images/armor/centurions command legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "germanic-beastmaster": {
+                name: "Germanic Beastmaster",
+                ilvl: "Item Level 200 · 4 Pieces",
+                images: [
+                    "images/armor/germanic beastmaster helmet.png",
+                    "images/armor/germanic beastmaster chest.png",
+                    "images/armor/germanic beastmaster gloves.png",
+                    "images/armor/germanic beastmaster legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "hoplomachus-linen": {
+                name: "Hoplomachus' Linen",
+                ilvl: "Item Level 200 · 4 Pieces",
+                images: [
+                    "images/armor/hoplomachus linen helmet.png",
+                    "images/armor/hoplomachus linen chest.png",
+                    "images/armor/hoplomachus linen gloves.png",
+                    "images/armor/hoplomachus linen legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "legion-issue": {
+                name: "Legion Issue",
+                ilvl: "Item Level 200 · 4 Pieces",
+                images: ["", "", "", ""],
+                stats: ["Stats pending from in-game"]
+            },
+            "murmillos-steel": {
+                name: "Murmillo's Steel",
+                ilvl: "Item Level 200 · 4 Pieces",
+                images: [
+                    "images/armor/murmillos steel helmet.png",
+                    "images/armor/murmillos steel chest.png",
+                    "images/armor/murmillos steel gloves.png",
+                    "images/armor/murmillos steel legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "retiarius-tide": {
+                name: "Retiarius Tide",
+                ilvl: "Item Level 200 · 4 Pieces",
+                images: [
+                    "images/armor/retlarlus tide helmet.png",
+                    "images/armor/retlarlus tide chest.png",
+                    "images/armor/retlarlus tide gloves.png",
+                    "images/armor/retlarlus tide legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "auxilia-leathers": {
+                name: "Auxilia Leathers",
+                ilvl: "Item Level 150 · 4 Pieces",
+                images: [
+                    "images/armor/Auxilla leathers helmet.png",
+                    "",
+                    "images/armor/Auxilla leathers gloves.png",
+                    "images/armor/Auxilla leathers legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "eques-scales": {
+                name: "Eques' Scales",
+                ilvl: "Item Level 150 · 4 Pieces",
+                images: [
+                    "images/armor/Eques scales helmet.png",
+                    "images/armor/Eques scales chest.png",
+                    "images/armor/Eques scales gloves.png",
+                    "images/armor/Eques scales legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "numidian-outrider": {
+                name: "Numidian Outrider",
+                ilvl: "Item Level 150 · 4 Pieces",
+                images: [
+                    "",
+                    "images/armor/Numidian Outrider chest.png",
+                    "images/armor/Numidian Outrider gloves.png",
+                    "images/armor/Numidian Outrider legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "samnite-bronze": {
+                name: "Samnite Bronze",
+                ilvl: "Item Level 150 · 4 Pieces",
+                images: [
+                    "images/armor/samnite bronze helmet.png",
+                    "images/armor/samnite bronze chest.png",
+                    "images/armor/samnite bronze gloves.png",
+                    "images/armor/samnite bronze legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "thraex-harness": {
+                name: "Thraex Harness",
+                ilvl: "Item Level 150 · 4 Pieces",
+                images: [
+                    "images/armor/thraex harness helmet.png",
+                    "images/armor/thraex harness  chest.png",
+                    "images/armor/thraex harness gloves.png",
+                    "images/armor/thraex harness legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "prisoners-leathers": {
+                name: "Prisoner's Leathers",
+                ilvl: "Item Level 100 · 4 Pieces",
+                images: [
+                    "images/armor/prisoner leather helmet.png",
+                    "images/armor/prisoner leather chest.png",
+                    "images/armor/prisoner leather gloves.png",
+                    "images/armor/prisoner leather legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            },
+            "tiros-linen": {
+                name: "Tiro's Linen",
+                ilvl: "Item Level 100 · 4 Pieces",
+                images: ["", "", "", ""],
+                stats: ["Stats pending from in-game"]
+            },
+            "venators-hide": {
+                name: "Venator's Hide",
+                ilvl: "Item Level 100 · 4 Pieces",
+                images: [
+                    "images/armor/venators hide helmet.png",
+                    "images/armor/venators hide chest.png",
+                    "images/armor/venators hide gloves.png",
+                    "images/armor/venators hide legs.png"
+                ],
+                stats: ["Stats pending from in-game"]
+            }
+        };
+
+        function openArmorModal(key) {
+            const modal = document.getElementById("armor-modal");
+            const entry = ARMOR_DATA[key];
+            if (!modal || !entry) return;
+
+            document.getElementById("armor-modal-title").textContent = entry.name;
+            document.getElementById("armor-modal-meta").textContent = entry.ilvl;
+
+            [
+                { img: document.getElementById("armor-slot-1"), idx: 0 },
+                { img: document.getElementById("armor-slot-2"), idx: 1 },
+                { img: document.getElementById("armor-slot-3"), idx: 2 },
+                { img: document.getElementById("armor-slot-4"), idx: 3 }
+            ].forEach(({ img, idx }) => {
+                if (!img) return;
+                const src = entry.images && entry.images[idx] ? entry.images[idx] : "";
+                const placeholder = img.parentElement.querySelector(".armor-slot-placeholder");
+                if (src) {
+                    img.src = src;
+                    img.alt = `${entry.name} piece ${idx + 1}`;
+                    img.hidden = false;
+                    if (placeholder) placeholder.hidden = true;
+                } else {
+                    img.removeAttribute("src");
+                    img.alt = "";
+                    img.hidden = true;
+                    if (placeholder) placeholder.hidden = false;
+                }
+            });
+
+            const statsListEl = document.getElementById("armor-stats-list");
+            statsListEl.innerHTML = "";
+            (entry.stats || []).forEach((statText) => {
+                const li = document.createElement("li");
+                li.textContent = statText;
+                statsListEl.appendChild(li);
+            });
+
+            modal.hidden = false;
+        }
+
+        function closeArmorModal() {
+            const modal = document.getElementById("armor-modal");
+            if (modal) modal.hidden = true;
+        }
+
+        document.addEventListener("click", (e) => {
+            const card = e.target.closest(".armor-page .class-card[data-armor]");
+            if (card) {
+                openArmorModal(card.dataset.armor);
+                return;
+            }
+            if (e.target.closest("[data-close-modal]")) {
+                closeArmorModal();
+            }
+        });
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") {
+                closeArmorModal();
+            }
+            const card = e.target.closest(".armor-page .class-card[data-armor]");
+            if (card && (e.key === "Enter" || e.key === " ")) {
+                e.preventDefault();
+                openArmorModal(card.dataset.armor);
+            }
+        });
+
+        // Initial page load
+        loadPage('pages/home.html');
+
+        const pageCache = {};
+
+        function searchablePages() {
+            const urls = new Set(['pages/credits.html']);
+            document.querySelectorAll('.nav-link').forEach(a => {
+                const m = /loadPage\('([^']*)'\)/.exec(a.getAttribute('onclick') || '');
+                if (m && m[1]) urls.add(m[1].replace(/^\//, ''));
+            });
+            return [...urls];
+        }
+
+        async function readPage(url) {
+            if (!(url in pageCache)) {
+                try {
+                    const res = await fetch(url);
+                    if (!res.ok) throw new Error(res.status);
+                    const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+                    doc.querySelectorAll('script, style, nav').forEach(el => el.remove());
+                    const h1 = doc.querySelector('h1');
+                    pageCache[url] = {
+                        url,
+                        title: h1 ? h1.textContent.trim() : url,
+                        text: doc.body.textContent.replace(/\s+/g, ' ').trim()
+                    };
+                } catch {
+                    pageCache[url] = null; // missing page: skipped
+                }
+            }
+            return pageCache[url];
+        }
+
+        function snippetNode(text, query) {
+            const i = text.toLowerCase().indexOf(query.toLowerCase());
+            const start = Math.max(0, i - 60);
+            const end = Math.min(text.length, i + query.length + 120);
+            const p = document.createElement('p');
+            p.className = 'search-snippet';
+            p.append((start > 0 ? '…' : '') + text.slice(start, i));
+            const mark = document.createElement('mark');
+            mark.textContent = text.slice(i, i + query.length);
+            p.append(mark, text.slice(i + query.length, end) + (end < text.length ? '…' : ''));
+            return p;
+        }
+
+        async function runSearch(query) {
+            query = query.trim();
+            if (!query) return;
+            const q = query.toLowerCase();
+            const pages = (await Promise.all(searchablePages().map(readPage))).filter(Boolean);
+            const hits = pages
+                .map(pg => {
+                    const lower = pg.text.toLowerCase();
+                    let count = 0, at = 0;
+                    while ((at = lower.indexOf(q, at)) !== -1) {count++; at += q.length;}
+                    const titleHit = pg.title.toLowerCase().includes(q);
+                    return {pg, count, score: count + (titleHit ? 100 : 0)};
+                })
+                .filter(h => h.score > 0)
+                .sort((a, b) => b.score - a.score);
+
+            const main = document.getElementById('content');
+            main.textContent = '';
+            const wrap = document.createElement('section');
+            wrap.className = 'wiki-page';
+            wrap.innerHTML = `
+                <nav class="wiki-breadcrumb" aria-label="Breadcrumb">
+                    <a href="#" onclick="loadPage('pages/home.html'); return false;">Home</a>
+                    <span aria-hidden="true">/</span><span aria-current="page">Search</span>
+                </nav>
+                <div class="wiki-title-row">
+                    <span class="title-badge"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></span>
+                    <h1 class="wiki-title">Search</h1>
+                </div>
+                <div class="wiki-panel wiki-panel-pad"><p class="wiki-body" data-summary></p></div>
+                <div class="search-results"></div>`;
+            main.append(wrap);
+            wrap.querySelector('[data-summary]').textContent = hits.length
+                ? hits.length + (hits.length === 1 ? ' page matches' : ' pages match') + ' “' + query + '”'
+                : 'No results for “' + query + '”. Try a different word.';
+
+            const list = wrap.querySelector('.search-results');
+            hits.forEach(h => {
+                const card = document.createElement('a');
+                card.className = 'wiki-panel search-result';
+                card.href = '#';
+                card.onclick = () => {loadPage(h.pg.url); return false;};
+                const title = document.createElement('h2');
+                title.className = 'search-result-title';
+                title.textContent = h.pg.title;
+                const meta = document.createElement('span');
+                meta.className = 'search-result-meta';
+                meta.textContent = h.count + (h.count === 1 ? ' match' : ' matches');
+                card.append(title, snippetNode(h.pg.text, query), meta);
+                list.append(card);
+            });
+            setActiveNav(null);
+            window.scrollTo(0, 0);
+        }
+
+        document.querySelector('.search').addEventListener('submit', e => {
+            e.preventDefault();
+            runSearch(new FormData(e.target).get('q') || '');
+        });
+    </script>
+</body>
+
+</html>
