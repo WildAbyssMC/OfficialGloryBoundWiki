@@ -1526,3 +1526,397 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ============================================================
+   BLESSINGS
+   ============================================================ */
+.blessings-page {
+    --rarity-secret: #ff6672;
+    --rarity-mythic: #ff7ca3;
+    --rarity-legendary: #ffb82e;
+    --rarity-epic: #bb8bff;
+    --rarity-rare: #62aef2;
+    --rarity-removed: #a69b8a;
+}
+
+.blessing-chances {
+    margin-top: 1.75rem;
+}
+
+.blessing-chances .class-card-inner {
+    padding: 1.5rem;
+}
+
+.blessing-section-heading,
+.blessing-collection-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.blessing-section-heading .wiki-section-title,
+.blessing-collection-heading .wiki-section-title {
+    margin: 0.15rem 0 0;
+}
+
+.blessing-eyebrow {
+    color: var(--color-primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.blessing-section-note {
+    margin: 0 0 0.3rem;
+    color: var(--color-muted-foreground);
+    font-size: 0.85rem;
+    text-align: right;
+}
+
+.blessing-chance-table {
+    margin-top: 1rem;
+}
+
+.blessing-chance-table tbody th {
+    font-weight: 500;
+}
+
+.rarity-text {
+    font-weight: 600;
+}
+
+.rarity-text.rarity-secret,
+.rarity-secret .blessing-rarity-header h3 {
+    color: var(--rarity-secret);
+}
+
+.rarity-text.rarity-mythic,
+.rarity-mythic .blessing-rarity-header h3 {
+    color: var(--rarity-mythic);
+}
+
+.rarity-text.rarity-legendary,
+.rarity-legendary .blessing-rarity-header h3 {
+    color: var(--rarity-legendary);
+}
+
+.rarity-text.rarity-epic,
+.rarity-epic .blessing-rarity-header h3 {
+    color: var(--rarity-epic);
+}
+
+.rarity-text.rarity-rare,
+.rarity-rare .blessing-rarity-header h3 {
+    color: var(--rarity-rare);
+}
+
+.rarity-text.rarity-removed,
+.rarity-removed .blessing-rarity-header h3 {
+    color: var(--rarity-removed);
+}
+
+.blessing-collection {
+    margin-top: 3rem;
+}
+
+.blessing-collection-heading {
+    margin-bottom: 1rem;
+}
+
+.blessing-total {
+    padding: 0.35rem 0.7rem;
+    border: 1px solid var(--color-panel-border);
+    border-radius: 999px;
+    color: var(--color-muted-foreground);
+    font-size: 0.8rem;
+}
+
+.blessing-rarity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+    align-items: stretch;
+}
+
+.blessing-rarity-card {
+    --rarity-color: var(--color-bronze);
+    position: relative;
+    min-width: 0;
+    padding: 1.1rem;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--rarity-color) 45%, transparent);
+    background:
+        radial-gradient(ellipse at 100% 0, color-mix(in srgb, var(--rarity-color) 12%, transparent), transparent 58%),
+        linear-gradient(155deg, rgba(33, 21, 12, 0.98), rgba(23, 14, 8, 0.98));
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.13);
+}
+
+.blessing-rarity-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 1.1rem;
+    width: 3rem;
+    height: 2px;
+    background: var(--rarity-color);
+    box-shadow: 0 0 16px color-mix(in srgb, var(--rarity-color) 60%, transparent);
+}
+
+.blessing-rarity-card.rarity-secret { --rarity-color: var(--rarity-secret); }
+.blessing-rarity-card.rarity-mythic { --rarity-color: var(--rarity-mythic); }
+.blessing-rarity-card.rarity-legendary { --rarity-color: var(--rarity-legendary); }
+.blessing-rarity-card.rarity-epic { --rarity-color: var(--rarity-epic); }
+.blessing-rarity-card.rarity-rare { --rarity-color: var(--rarity-rare); }
+.blessing-rarity-card.rarity-removed { --rarity-color: var(--rarity-removed); }
+
+.blessing-rarity-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem;
+    min-height: 4.5rem;
+    margin-bottom: 0.6rem;
+}
+
+.blessing-rarity-header h3 {
+    margin: 0.1rem 0 0;
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    line-height: 1.15;
+}
+
+.blessing-chance {
+    margin: 0;
+    color: var(--color-muted-foreground);
+    font-size: 0.76rem;
+}
+
+.blessing-rarity-count {
+    color: color-mix(in srgb, var(--rarity-color) 74%, var(--color-muted-foreground));
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+}
+
+.blessing-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.blessing-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 0.4rem;
+    width: 100%;
+    min-height: 2.8rem;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid rgba(138, 106, 63, 0.58);
+    background: rgba(23, 14, 8, 0.72);
+    color: var(--rarity-color);
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-align: left;
+    transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+}
+
+.blessing-card:hover,
+.blessing-card:focus-visible {
+    border-color: var(--rarity-color);
+    background: color-mix(in srgb, var(--rarity-color) 9%, var(--color-input));
+    transform: translateY(-1px);
+}
+
+.blessing-card:focus-visible {
+    outline: 2px solid var(--rarity-color);
+    outline-offset: 2px;
+}
+
+.blessing-card-arrow {
+    opacity: 0;
+    transform: translate(-3px, 3px);
+    transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.blessing-card:hover .blessing-card-arrow,
+.blessing-card:focus-visible .blessing-card-arrow {
+    opacity: 0.8;
+    transform: translate(0, 0);
+}
+
+.blessing-card-tag {
+    color: var(--color-primary);
+    font-size: 0.69rem;
+    font-weight: 500;
+}
+
+.blessing-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.blessing-modal[hidden] {
+    display: none;
+}
+
+.blessing-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    border: 0;
+    background: rgba(5, 4, 3, 0.8);
+    backdrop-filter: blur(5px);
+}
+
+.blessing-modal-dialog {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 860px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+
+.blessing-modal-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+    padding: 1.4rem;
+}
+
+.blessing-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.blessing-modal-meta {
+    margin: 0 0 0.25rem;
+    color: var(--color-primary);
+    font-size: 0.85rem;
+}
+
+.blessing-modal-title {
+    margin: 0;
+    color: var(--selected-rarity-color, var(--color-primary));
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 5vw, 2.3rem);
+    line-height: 1.15;
+}
+
+.blessing-modal-close {
+    flex: 0 0 auto;
+}
+
+.blessing-modal-content {
+    display: grid;
+    grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr);
+    gap: 1.1rem;
+    align-items: start;
+}
+
+.blessing-art {
+    display: grid;
+    min-height: 10rem;
+    place-items: center;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--selected-rarity-color, var(--color-primary)) 65%, transparent);
+    background:
+        radial-gradient(circle, rgba(255, 102, 114, 0.24), transparent 60%),
+        linear-gradient(145deg, #21150f, #140c07);
+}
+
+.blessing-art-sigil {
+    color: var(--selected-rarity-color, var(--color-primary));
+    font-size: 5rem;
+    text-shadow: 0 0 22px color-mix(in srgb, var(--selected-rarity-color, var(--color-primary)) 55%, transparent);
+}
+
+.blessing-modal-description {
+    margin: 0;
+    color: var(--color-foreground);
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+.blessing-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+}
+
+.blessing-stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid rgba(179, 160, 137, 0.22);
+    border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.018);
+}
+
+.blessing-stat span {
+    color: var(--color-muted-foreground);
+    font-size: 0.85rem;
+}
+
+.blessing-stat strong {
+    text-align: right;
+}
+
+.blessing-stats-pending {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 0.9rem;
+    border: 1px solid rgba(179, 160, 137, 0.22);
+    border-radius: 0.5rem;
+    color: var(--color-muted-foreground);
+    text-align: center;
+}
+
+@media (max-width: 640px) {
+    .blessing-section-heading,
+    .blessing-collection-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .blessing-section-note {
+        text-align: left;
+    }
+
+    .blessing-modal-content {
+        grid-template-columns: 1fr;
+    }
+
+    .blessing-art {
+        min-height: 7rem;
+    }
+
+    .blessing-art-sigil {
+        font-size: 3.5rem;
+    }
+
+    .blessing-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .blessing-card,
+    .blessing-card-arrow {
+        transition: none;
+    }
+}

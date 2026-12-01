@@ -1,0 +1,199 @@
+<section class="container wiki-page blessings-page">
+    <nav class="wiki-breadcrumb" aria-label="Breadcrumb">
+        <a href="#" onclick="loadPage('pages/home.html'); return false;">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Blessings</span>
+    </nav>
+
+    <header class="wiki-header">
+        <h1 class="wiki-title">Blessings</h1>
+        <p class="wiki-lead">
+            Castable abilities sorted by rarity. Explore the collection and select a blessing to see its details.
+        </p>
+    </header>
+
+    <section class="blessing-chances gb-frame" aria-labelledby="blessing-chances-title">
+        <div class="gb-frame-inner class-card-inner">
+            <div class="blessing-section-heading">
+                <div>
+                    <span class="blessing-eyebrow">The blessing pool</span>
+                    <h2 class="wiki-section-title" id="blessing-chances-title">Rarities &amp; Drop Chances</h2>
+                </div>
+                <p class="blessing-section-note">Drop chances shown are for obtainable blessings.</p>
+            </div>
+            <div class="wiki-table-wrap">
+                <table class="wiki-table blessing-chance-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Rarity</th>
+                            <th scope="col">Chance</th>
+                            <th scope="col">Blessings</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row"><span class="rarity-text rarity-secret">Secret</span></th><td>0.053%</td><td>3</td></tr>
+                        <tr><th scope="row"><span class="rarity-text rarity-mythic">Mythic</span></th><td>0.98%</td><td>3</td></tr>
+                        <tr><th scope="row"><span class="rarity-text rarity-legendary">Legendary</span></th><td>4%</td><td>4</td></tr>
+                        <tr><th scope="row"><span class="rarity-text rarity-epic">Epic</span></th><td>34.09%</td><td>4</td></tr>
+                        <tr><th scope="row"><span class="rarity-text rarity-rare">Rare</span></th><td>60.87%</td><td>8</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <div class="blessing-collection">
+        <div class="blessing-collection-heading">
+            <div>
+                <span class="blessing-eyebrow">Find your next move</span>
+                <h2 class="wiki-section-title">The Collection</h2>
+            </div>
+            <span class="blessing-total">23 blessings</span>
+        </div>
+
+        <div class="blessing-rarity-grid">
+            <section class="blessing-rarity-card rarity-secret" aria-labelledby="secret-title">
+                <header class="blessing-rarity-header">
+                    <div><p class="blessing-chance">0.053% chance</p><h3 id="secret-title">Secret</h3></div>
+                    <span class="blessing-rarity-count">03</span>
+                </header>
+                <div class="blessing-list">
+                    <button class="blessing-card" type="button" data-blessing="wings-of-the-inferno" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Wings of the Inferno</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="seraph-of-the-sun" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Seraph of the Sun</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="labors-of-hercules" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Labors of Hercules</span><span class="blessing-card-tag">Limited time</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="blessing-rarity-card rarity-mythic" aria-labelledby="mythic-title">
+                <header class="blessing-rarity-header">
+                    <div><p class="blessing-chance">0.98% chance</p><h3 id="mythic-title">Mythic</h3></div>
+                    <span class="blessing-rarity-count">03</span>
+                </header>
+                <div class="blessing-list">
+                    <button class="blessing-card" type="button" data-blessing="wrath-of-jupiter" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Wrath of Jupiter</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="judgement-of-sol" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Judgement of Sol</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="bond-of-aesculapius" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Bond of Aesculapius</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="blessing-rarity-card rarity-legendary" aria-labelledby="legendary-title">
+                <header class="blessing-rarity-header">
+                    <div><p class="blessing-chance">4% chance</p><h3 id="legendary-title">Legendary</h3></div>
+                    <span class="blessing-rarity-count">04</span>
+                </header>
+                <div class="blessing-list">
+                    <button class="blessing-card" type="button" data-blessing="meteor-fall" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Meteor Fall</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="spectral-blades" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Spectral Blades</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="phoenix-dash" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Phoenix Dash</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="ray-of-salus" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Ray of Salus</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="blessing-rarity-card rarity-epic" aria-labelledby="epic-title">
+                <header class="blessing-rarity-header">
+                    <div><p class="blessing-chance">34.09% chance</p><h3 id="epic-title">Epic</h3></div>
+                    <span class="blessing-rarity-count">04</span>
+                </header>
+                <div class="blessing-list">
+                    <button class="blessing-card" type="button" data-blessing="thunder-spear" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Thunder Spear</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="flame-crescent" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Flame Crescent</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="frost-nova" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Frost Nova</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="shadow-step" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Shadow Step</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="blessing-rarity-card rarity-rare" aria-labelledby="rare-title">
+                <header class="blessing-rarity-header">
+                    <div><p class="blessing-chance">60.87% chance</p><h3 id="rare-title">Rare</h3></div>
+                    <span class="blessing-rarity-count">08</span>
+                </header>
+                <div class="blessing-list">
+                    <button class="blessing-card" type="button" data-blessing="power-strike" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Power Strike</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="brute-rush" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Brute Rush</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="sand-toss" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Sand Toss</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="whirl-cut" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Whirl Cut</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="caesars-comet" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Caesar's Comet</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="piercing-pilum" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Piercing Pilum</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="iron-skin" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Iron Skin</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="blessing-card" type="button" data-blessing="wolf-fang" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Wolf Fang</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="blessing-rarity-card rarity-removed" aria-labelledby="removed-title">
+                <header class="blessing-rarity-header">
+                    <div><p class="blessing-chance">No longer obtainable</p><h3 id="removed-title">Removed</h3></div>
+                    <span class="blessing-rarity-count">01</span>
+                </header>
+                <div class="blessing-list">
+                    <button class="blessing-card" type="button" data-blessing="blight-of-orcus" aria-haspopup="dialog" aria-controls="blessing-modal">
+                        <span>Blight of Orcus</span><span class="blessing-card-tag">Secret</span><span class="blessing-card-arrow" aria-hidden="true">↗</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <div class="blessing-modal" id="blessing-modal" hidden>
+        <button class="blessing-modal-backdrop" type="button" data-close-blessing-modal aria-label="Close blessing details"></button>
+        <section class="gb-frame blessing-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="blessing-modal-title" aria-describedby="blessing-modal-description">
+            <div class="gb-frame-inner blessing-modal-inner">
+                <header class="blessing-modal-header">
+                    <div>
+                        <p class="blessing-modal-meta" id="blessing-modal-meta"></p>
+                        <h2 class="blessing-modal-title" id="blessing-modal-title"></h2>
+                    </div>
+                    <button type="button" class="gb-button blessing-modal-close" data-close-blessing-modal>Close</button>
+                </header>
+                <div class="blessing-modal-content">
+                    <div class="blessing-art" aria-hidden="true"><span class="blessing-art-sigil">✦</span></div>
+                    <p class="blessing-modal-description" id="blessing-modal-description"></p>
+                </div>
+                <div class="blessing-stats" id="blessing-modal-stats"></div>
+            </div>
+        </section>
+    </div>
+</section>

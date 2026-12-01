@@ -104,6 +104,7 @@
                 <li><a class="nav-link" href="#" onclick="loadPage('pages/armor.html'); return false;">Armor</a></li>
                 <li><a class="nav-link" href="#" onclick="loadPage('pages/weapons.html'); return false;">Weapons</a>
                 </li>
+                <li><a class="nav-link" href="#" onclick="loadPage('pages/blessings.html'); return false;">Blessings</a></li>
                 <li><a class="nav-link" href="#" onclick="loadPage('pages/gamemodes.html'); return false;">Game
                         Modes</a></li>
                 <li><a class="nav-link" href="#" onclick="loadPage('pages/survival.html'); return false;">Survival</a>
@@ -913,6 +914,98 @@
                 e.preventDefault();
                 openArmorModal(card.dataset.armor);
             }
+        });
+
+        const BLESSING_DETAILS = {
+            "bond-of-aesculapius": {
+                type: "Heal link",
+                description: "A golden serpent binds your nearest ally and heals you 4 times. A ring on him heals every ally in it too.",
+                stats: [
+                    ["Power", "3.65"],
+                    ["Cast", "E"],
+                    ["Damage", "x4.8"],
+                    ["Stagger", "0.5 s"],
+                    ["Heal now", "11.8%"],
+                    ["Then, 3 times", "5.4%"],
+                    ["Allies", "2"],
+                    ["Area", "17 studs"],
+                    ["Reach", "30 studs"],
+                    ["Cooldown", "9.8 s"],
+                    ["PvP hit", "2%"],
+                    ["PvP root", "0.3 s"],
+                    ["PvP heal", "4.1%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            }
+        };
+
+        let lastBlessingTrigger = null;
+
+        function openBlessingModal(card) {
+            const modal = document.getElementById("blessing-modal");
+            if (!modal) return;
+
+            const details = BLESSING_DETAILS[card.dataset.blessing];
+            const rarity = card.closest(".blessing-rarity-card");
+            const rarityName = rarity ? rarity.querySelector("h3").textContent : "";
+            const name = card.querySelector("span").textContent;
+            const statContainer = document.getElementById("blessing-modal-stats");
+
+            modal.style.setProperty(
+                "--selected-rarity-color",
+                getComputedStyle(card).getPropertyValue("--rarity-color").trim()
+            );
+            document.getElementById("blessing-modal-meta").textContent =
+                `${rarityName}${details && details.type ? ` · ${details.type}` : ""}`;
+            document.getElementById("blessing-modal-title").textContent = name;
+            document.getElementById("blessing-modal-description").textContent = details
+                ? details.description
+                : "Detailed combat stats for this blessing haven't been added to the wiki yet.";
+            statContainer.replaceChildren();
+
+            if (details) {
+                details.stats.forEach(([label, value]) => {
+                    const item = document.createElement("div");
+                    item.className = "blessing-stat";
+                    const statLabel = document.createElement("span");
+                    statLabel.textContent = label;
+                    const statValue = document.createElement("strong");
+                    statValue.textContent = value;
+                    item.append(statLabel, statValue);
+                    statContainer.appendChild(item);
+                });
+            } else {
+                const pending = document.createElement("p");
+                pending.className = "blessing-stats-pending";
+                pending.textContent = "Stats not documented";
+                statContainer.appendChild(pending);
+            }
+
+            lastBlessingTrigger = card;
+            modal.hidden = false;
+            modal.querySelector(".blessing-modal-close").focus();
+        }
+
+        function closeBlessingModal() {
+            const modal = document.getElementById("blessing-modal");
+            if (!modal || modal.hidden) return;
+            modal.hidden = true;
+            if (lastBlessingTrigger) lastBlessingTrigger.focus();
+        }
+
+        document.addEventListener("click", (e) => {
+            const card = e.target.closest(".blessings-page .blessing-card");
+            if (card) {
+                openBlessingModal(card);
+                return;
+            }
+            if (e.target.closest("[data-close-blessing-modal]")) {
+                closeBlessingModal();
+            }
+        });
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") closeBlessingModal();
         });
 
         // Initial page load
