@@ -1245,6 +1245,24 @@
                     ["PvP hit", "11.3%"],
                     ["PvP cooldown", "10 s"]
                 ]
+            },
+            "blight-of-orcus": {
+                meta: "Secret · Limited-time · Removed",
+                description: "The ground rots around you. Chains bind up to 6 foes and stun, the rot bites 3 times, then thorns burst.",
+                stats: [
+                    ["Power", "4.61"],
+                    ["Cast", "R"],
+                    ["Damage", "x4.1"],
+                    ["Binds", "6"],
+                    ["Rot, 3 bites", "x2.5"],
+                    ["Burst", "x4.9"],
+                    ["Stun", "1.4 s"],
+                    ["Area", "25 studs"],
+                    ["Cooldown", "10.8 s"],
+                    ["PvP hit", "4.9%"],
+                    ["PvP root", "0.8 s"],
+                    ["PvP cooldown", "10 s"]
+                ]
             }
         };
 
@@ -1264,8 +1282,9 @@
                 "--selected-rarity-color",
                 getComputedStyle(card).getPropertyValue("--rarity-color").trim()
             );
-            document.getElementById("blessing-modal-meta").textContent =
-                `${rarityName}${details && details.type ? ` · ${details.type}` : ""}`;
+            document.getElementById("blessing-modal-meta").textContent = details && details.meta
+                ? details.meta
+                : `${rarityName}${details && details.type ? ` · ${details.type}` : ""}`;
             document.getElementById("blessing-modal-title").textContent = name;
             document.getElementById("blessing-modal-description").textContent = details
                 ? details.description
