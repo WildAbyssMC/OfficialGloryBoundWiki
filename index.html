@@ -917,16 +917,259 @@
         });
 
         const BLESSING_DETAILS = {
+            "power-strike": {
+                type: "Frontal strike",
+                description: "A charged slash that cleaves the foes in front of you.",
+                stats: [
+                    ["Power", "1.41"],
+                    ["Cast", "R"],
+                    ["Damage", "x4.2"],
+                    ["Reach", "11 studs"],
+                    ["Cooldown", "6.9 s"],
+                    ["PvP hit", "10.2%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "brute-rush": {
+                type: "Dash strike",
+                description: "Charge shoulder first and stagger everything in your path.",
+                stats: [
+                    ["Power", "1.45"],
+                    ["Cast", "R"],
+                    ["Damage", "x4"],
+                    ["Stagger", "0.5 s"],
+                    ["Reach", "12 studs"],
+                    ["Cooldown", "6.9 s"],
+                    ["PvP hit", "9.8%"],
+                    ["PvP root", "0.5 s"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "sand-toss": {
+                type: "Frontal strike",
+                description: "Fling arena sand: the foes in front reel, blinded.",
+                stats: [
+                    ["Power", "1.45"],
+                    ["Cast", "R"],
+                    ["Damage", "x3.9"],
+                    ["Stun", "1.1 s"],
+                    ["Reach", "15 studs"],
+                    ["Cooldown", "6.9 s"],
+                    ["PvP hit", "6.7%"],
+                    ["PvP root", "0.8 s"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "whirl-cut": {
+                type: "Strike all around",
+                description: "Spin with your blade out and cut every foe around you.",
+                stats: [
+                    ["Power", "1.45"],
+                    ["Cast", "R"],
+                    ["Damage", "x3.9"],
+                    ["Area", "11 studs"],
+                    ["Cooldown", "6.9 s"],
+                    ["PvP hit", "8.3%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "caesars-comet": {
+                type: "Leap strike",
+                description: "Become the star of Caesar: soar into the sky and fall on your foes in a blaze.",
+                stats: [
+                    ["Power", "1.41"],
+                    ["Cast", "R"],
+                    ["Damage", "x3.3"],
+                    ["Area", "9 studs"],
+                    ["Reach", "16 studs"],
+                    ["Cooldown", "6.9 s"],
+                    ["PvP hit", "15%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "iron-skin": {
+                type: "Blessing",
+                description: "Harden like iron for 4.2 s: take 40% less damage, hit 20% harder.",
+                stats: [
+                    ["Power", "1.47"],
+                    ["Cast", "R"],
+                    ["Guard, 5.5 s", "40%"],
+                    ["Damage boost", "+20%"],
+                    ["Cooldown", "5.9 s"],
+                    ["PvP guard, 3 s", "19%"],
+                    ["PvP boost", "+10%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "wolf-fang": {
+                type: "Dash strike",
+                description: "Lunge through the pack like a wolf, slashing all you pass.",
+                stats: [
+                    ["Power", "1.47"],
+                    ["Cast", "R"],
+                    ["Damage", "x3.7"],
+                    ["Reach", "18 studs"],
+                    ["Cooldown", "6.9 s"],
+                    ["PvP hit", "11.5%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "piercing-pilum": {
+                type: "Line strike",
+                description: "Hurl a blazing pilum that runs through every foe in its line.",
+                stats: [
+                    ["Power", "1.48"],
+                    ["Cast", "R"],
+                    ["Damage", "x4.1"],
+                    ["Reach", "60 studs"],
+                    ["Cooldown", "6.9 s"],
+                    ["PvP hit", "9.7%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "thunder-spear": {
+                type: "Line strike",
+                description: "A spear of lightning tears through the arena in a straight line.",
+                stats: [
+                    ["Power", "1.88"],
+                    ["Cast", "R"],
+                    ["Damage", "x4.9"],
+                    ["Stagger", "0.5 s"],
+                    ["Reach", "70 studs"],
+                    ["Cooldown", "7.8 s"],
+                    ["PvP hit", "4.3%"],
+                    ["PvP root", "0.8 s"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "flame-crescent": {
+                type: "Frontal strike",
+                description: "Your blade sweeps a crescent of fire and sets the foes alight.",
+                stats: [
+                    ["Power", "1.9"],
+                    ["Cast", "R"],
+                    ["Damage", "x2.4"],
+                    ["Burn, 3.9 s", "x1.9"],
+                    ["Reach", "22 studs"],
+                    ["Cooldown", "7.8 s"],
+                    ["PvP hit", "6.9%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "frost-nova": {
+                type: "Strike all around",
+                description: "Burst into ice: the foes around you freeze in place.",
+                stats: [
+                    ["Power", "1.9"],
+                    ["Cast", "R"],
+                    ["Damage", "x3.8"],
+                    ["Stun", "1.3 s"],
+                    ["Area", "19 studs"],
+                    ["Cooldown", "7.8 s"],
+                    ["PvP hit", "3.2%"],
+                    ["PvP root", "0.8 s"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "shadow-step": {
+                type: "Shadow strike",
+                description: "Vanish in smoke and strike the nearest foe from behind.",
+                stats: [
+                    ["Power", "1.71"],
+                    ["Cast", "R"],
+                    ["Damage", "x4"],
+                    ["Crit", "Always"],
+                    ["Reach", "34 studs"],
+                    ["Cooldown", "7.8 s"],
+                    ["PvP hit", "9.1%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "meteor-fall": {
+                type: "Barrage",
+                description: "Call burning stones from the sky on the foes around you.",
+                stats: [
+                    ["Power", "2.74"],
+                    ["Cast", "R"],
+                    ["Damage per hit", "x2.4"],
+                    ["Hits", "6"],
+                    ["Area", "50 studs"],
+                    ["Cooldown", "8.8 s"],
+                    ["PvP hit", "11.1%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "spectral-blades": {
+                type: "Barrage",
+                description: "The ghost swords at your back fly out and pierce the foes.",
+                stats: [
+                    ["Power", "2.63"],
+                    ["Cast", "R"],
+                    ["Damage per hit", "x2.4"],
+                    ["Hits", "8"],
+                    ["Area", "47 studs"],
+                    ["Cooldown", "8.8 s"],
+                    ["PvP hit", "8.3%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "phoenix-dash": {
+                type: "Dash strike",
+                description: "Become a phoenix for an instant and burn a path through the foes.",
+                stats: [
+                    ["Power", "3.21"],
+                    ["Cast", "R"],
+                    ["Damage", "x4.8"],
+                    ["Burn, 3.9 s", "x5"],
+                    ["Reach", "28 studs"],
+                    ["Cooldown", "8.8 s"],
+                    ["PvP hit", "6.7%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "ray-of-salus": {
+                type: "Aimed heal",
+                description: "A ray of light heals you and the allies near you or on it, and burns the foes. Allies near death heal more.",
+                stats: [
+                    ["Power", "2.65"],
+                    ["Cast", "R"],
+                    ["Damage", "x3.6"],
+                    ["Heal ally", "35%"],
+                    ["Heal self", "25.9%"],
+                    ["Allies", "2"],
+                    ["Reach", "38 studs"],
+                    ["Cooldown", "8.8 s"],
+                    ["PvP hit", "3%"],
+                    ["PvP heal", "6%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "wrath-of-jupiter": {
+                type: "Barrage",
+                description: "The king of the gods answers: thunderbolts strike every foe near you.",
+                stats: [
+                    ["Power", "3.5"],
+                    ["Cast", "R"],
+                    ["Damage per hit", "x2.4"],
+                    ["Hits", "10"],
+                    ["Stagger", "0.5 s"],
+                    ["Area", "57 studs"],
+                    ["Cooldown", "9.8 s"],
+                    ["PvP hit", "2.9%"],
+                    ["PvP root", "0.8 s"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
             "bond-of-aesculapius": {
                 type: "Heal link",
                 description: "A golden serpent binds your nearest ally and heals you 4 times. A ring on him heals every ally in it too.",
                 stats: [
                     ["Power", "3.65"],
-                    ["Cast", "E"],
+                    ["Cast", "R"],
                     ["Damage", "x4.8"],
                     ["Stagger", "0.5 s"],
-                    ["Heal now", "11.8%"],
-                    ["Then, 3 times", "5.4%"],
+                    ["Heal now", "17.3%"],
+                    ["Then, 3 times", "7.9%"],
                     ["Allies", "2"],
                     ["Area", "17 studs"],
                     ["Reach", "30 studs"],
@@ -934,6 +1177,72 @@
                     ["PvP hit", "2%"],
                     ["PvP root", "0.3 s"],
                     ["PvP heal", "4.1%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "judgement-of-sol": {
+                type: "Judgement",
+                description: "A sun sigil opens above the foes and a pillar of light burns them.",
+                stats: [
+                    ["Power", "3.72"],
+                    ["Cast", "R"],
+                    ["Damage per hit", "x5.4"],
+                    ["Pulses", "2"],
+                    ["Area", "22 studs"],
+                    ["Reach", "22 studs"],
+                    ["Cooldown", "9.8 s"],
+                    ["PvP hit", "9.1%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "wings-of-the-inferno": {
+                type: "Brand and burst",
+                description: "Hellfire brands up to 8 foes. Each brand explodes when its foe falls, or after 3.6 s.",
+                stats: [
+                    ["Power", "4.61"],
+                    ["Cast", "R"],
+                    ["Damage per hit", "x2"],
+                    ["Hits", "8"],
+                    ["Erupts", "x3"],
+                    ["Burn, 3.9 s", "x2.6"],
+                    ["Area", "69 studs"],
+                    ["Cooldown", "10.8 s"],
+                    ["PvP hit", "7%"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "seraph-of-the-sun": {
+                type: "Mark and smite",
+                description: "Sun spears smite up to 10 foes and stun, then a great spear falls. Near allies get a ward.",
+                stats: [
+                    ["Power", "4.62"],
+                    ["Cast", "R"],
+                    ["Damage per hit", "x2"],
+                    ["Spears", "10"],
+                    ["Finale", "x5.7"],
+                    ["Stun", "1.4 s"],
+                    ["Allies", "2"],
+                    ["Guard, 3.6 s", "25%"],
+                    ["Area", "62 studs"],
+                    ["Cooldown", "10.8 s"],
+                    ["PvP hit", "4.4%"],
+                    ["PvP root", "0.4 s"],
+                    ["PvP cooldown", "10 s"]
+                ]
+            },
+            "labors-of-hercules": {
+                type: "Limited",
+                description: "Hercules appears when foes are near and fights at your side. Press to unleash his area strike.",
+                stats: [
+                    ["Power", "4.23"],
+                    ["Cast", "R"],
+                    ["Damage per hit", "x1.5"],
+                    ["Strikes", "12"],
+                    ["Finisher", "x8.5"],
+                    ["Stagger", "0.5 s"],
+                    ["Reach", "36 studs"],
+                    ["Cooldown", "12.7 s"],
+                    ["PvP hit", "11.3%"],
                     ["PvP cooldown", "10 s"]
                 ]
             }
