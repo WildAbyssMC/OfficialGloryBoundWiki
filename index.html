@@ -1289,6 +1289,29 @@
             document.getElementById("blessing-modal-description").textContent = details
                 ? details.description
                 : "Detailed combat stats for this blessing haven't been added to the wiki yet.";
+            const art = modal.querySelector(".blessing-art");
+            art.replaceChildren();
+            if (card.dataset.image) {
+                art.removeAttribute("aria-hidden");
+                const image = document.createElement("img");
+                image.className = "blessing-art-image";
+                image.src = card.dataset.image;
+                image.alt = `${name} screenshot`;
+                image.addEventListener("error", () => {
+                    if (image.parentNode !== art) return;
+                    const error = document.createElement("span");
+                    error.className = "blessing-art-error";
+                    error.textContent = "Screenshot could not be loaded.";
+                    art.replaceChildren(error);
+                }, { once: true });
+                art.appendChild(image);
+            } else {
+                art.setAttribute("aria-hidden", "true");
+                const sigil = document.createElement("span");
+                sigil.className = "blessing-art-sigil";
+                sigil.textContent = "✦";
+                art.appendChild(sigil);
+            }
             statContainer.replaceChildren();
 
             if (details) {

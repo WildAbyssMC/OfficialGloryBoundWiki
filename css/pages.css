@@ -1820,7 +1820,7 @@ body {
 
 .blessing-modal-content {
     display: grid;
-    grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr);
+    grid-template-columns: minmax(12rem, 0.85fr) minmax(0, 1.15fr);
     gap: 1.1rem;
     align-items: start;
 }
@@ -1840,6 +1840,19 @@ body {
     color: var(--selected-rarity-color, var(--color-primary));
     font-size: 5rem;
     text-shadow: 0 0 22px color-mix(in srgb, var(--selected-rarity-color, var(--color-primary)) 55%, transparent);
+}
+
+.blessing-art-image {
+    display: block;
+    width: 100%;
+    max-height: 20rem;
+    object-fit: contain;
+}
+
+.blessing-art-error {
+    padding: 1rem;
+    color: var(--color-muted-foreground);
+    text-align: center;
 }
 
 .blessing-modal-description {
