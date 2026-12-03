@@ -243,8 +243,16 @@
     display: block;
     width: 100%;
     max-width: 100%;
+    margin-bottom: 1rem;
     border: 0;
     border-radius: 4px;
+}
+
+.discord-join-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
 }
 
 /* Home hero */
