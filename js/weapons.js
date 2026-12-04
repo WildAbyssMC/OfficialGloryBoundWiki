@@ -6,14 +6,14 @@ const WEAPON_CLASSES = {
 };
 
 const WEAPON_RARITY_ORDER = [
-    'Common',
-    'Uncommon',
-    'Rare',
-    'Epic',
-    'Legendary',
-    'Mythic',
     'Divine',
-    'Cursed'
+    'Cursed',
+    'Mythic',
+    'Legendary',
+    'Epic',
+    'Rare',
+    'Uncommon',
+    'Common'
 ];
 
 const WEAPON_CATALOG = [
