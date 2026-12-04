@@ -852,6 +852,22 @@
     height: 100%;
 }
 
+.weapons-page .weapon-class-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    transition: transform .15s, border-color .15s;
+}
+
+.weapons-page .weapon-class-link:hover {
+    transform: translateY(-2px);
+}
+
+.weapons-page .weapon-class-link:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
 .weapons-page .class-card-inner {
     display: flex;
     flex-direction: column;
@@ -875,9 +891,102 @@
     color: var(--color-foreground);
 }
 
+.weapon-gallery-page .wiki-section-title {
+    margin-top: 2rem;
+}
+
+.weapon-gallery-controls {
+    display: flex;
+    gap: .75rem;
+    max-width: 38rem;
+    margin: 1.5rem 0;
+}
+
+.weapon-gallery-controls input {
+    flex: 1;
+    min-width: 0;
+    padding: .7rem .85rem;
+    border: 1px solid rgba(200, 160, 80, .5);
+    background: rgba(0, 0, 0, .3);
+    color: var(--color-foreground);
+    font: inherit;
+}
+
+.weapon-gallery-controls button {
+    padding: .7rem 1rem;
+    border: 1px solid rgba(200, 160, 80, .8);
+    background: rgba(200, 160, 80, .12);
+    color: var(--color-foreground);
+    font: inherit;
+    cursor: pointer;
+}
+
+.weapon-gallery-controls input:focus-visible,
+.weapon-gallery-controls button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.weapon-gallery-status {
+    margin: 0 0 1rem;
+    color: var(--color-muted-foreground);
+}
+
+.weapon-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+    gap: 1rem;
+}
+
+.weapon-gallery-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(200, 160, 80, .4);
+    background: rgba(0, 0, 0, .25);
+}
+
+.weapon-gallery-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.weapon-gallery-caption {
+    padding: .75rem 1rem 1rem;
+    border-top: 1px solid rgba(200, 160, 80, .4);
+}
+
+.weapon-gallery-rarity {
+    margin: 0;
+    color: var(--color-primary);
+    font-size: .8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+}
+
+.weapon-gallery-caption h3 {
+    margin: .25rem 0 0;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+}
+
+.weapon-gallery-empty {
+    margin: 1.5rem 0;
+    color: var(--color-muted-foreground);
+}
+
 @media (max-width: 600px) {
     .weapons-page .wiki-grid {
         grid-template-columns: 1fr;
+    }
+
+    .weapon-gallery-controls {
+        flex-wrap: wrap;
+    }
+
+    .weapon-gallery-controls input {
+        flex-basis: 100%;
     }
 }
 

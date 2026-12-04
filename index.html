@@ -33,6 +33,7 @@
     <link rel="stylesheet" href="/css/main.css" />
     <link rel="stylesheet" href="/css/pages.css">
     <link rel="icon" href="/glorybound-favicon.svg" type="image/svg+xml" />
+    <script src="/js/weapons.js" defer></script>
 </head>
 
 <body>
@@ -196,7 +197,13 @@
 
                 // Display requested page
                 main.innerHTML = html;
-                setActiveNav(url);
+                const weaponGallery = main.querySelector('[data-weapon-gallery]');
+                if (weaponGallery) {
+                    window.initializeWeaponGallery(url, weaponGallery);
+                    setActiveNav('pages/weapons.html');
+                } else {
+                    setActiveNav(url);
+                }
 
                 // Scroll to the top
                 window.scrollTo({
