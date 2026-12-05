@@ -945,6 +945,11 @@
     background: rgba(0, 0, 0, .25);
 }
 
+.weapon-gallery-card-screenshot {
+    border: 0;
+    background: transparent;
+}
+
 .weapon-gallery-card img {
     display: block;
     width: 100%;

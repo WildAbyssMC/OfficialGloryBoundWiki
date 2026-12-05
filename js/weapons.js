@@ -19,8 +19,10 @@ const WEAPON_RARITY_ORDER = [
 const WEAPON_CATALOG = [
     ['gladiator', 'Mythic', 'daemon-gladius', 'Daemon Gladius'],
     ['gladiator', 'Mythic', 'moonlit-gladius', 'Moonlit Gladius'],
+    ['gladiator', 'Divine', 'empyrean-leaf-blade', 'Empyrean Leaf Blade', true],
     ['gladiator', 'Legendary', 'gladius-of-triumph', 'Gladius of Triumph'],
     ['gladiator', 'Legendary', 'vulcans-forgeblade', "Vulcan's Forgeblade"],
+    ['gladiator', 'Legendary', 'bellator-gladius', 'Bellator Gladius', true],
     ['gladiator', 'Epic', 'obsidian-gladius', 'Obsidian Gladius'],
     ['gladiator', 'Epic', 'praetorian-gladius', 'Praetorian Gladius'],
     ['gladiator', 'Epic', 'anubis-khopesh', 'Anubis Khopesh'],
@@ -37,8 +39,10 @@ const WEAPON_CATALOG = [
 
     ['lancer', 'Mythic', 'phlegethon-hasta', 'Phlegethon Hasta'],
     ['lancer', 'Mythic', 'moonbeam-hasta', 'Moonbeam Hasta'],
+    ['lancer', 'Divine', 'empyrean-feather-spear', 'Empyrean Feather Spear', true],
     ['lancer', 'Legendary', 'triumphal-lancea', 'Triumphal Lancea'],
     ['lancer', 'Legendary', 'vulcans-pike', "Vulcan's Pike"],
+    ['lancer', 'Legendary', 'bellator-hasta', 'Bellator Hasta', true],
     ['lancer', 'Epic', 'pilum-of-mars', 'Pilum of Mars'],
     ['lancer', 'Epic', 'draco-spear', 'Draco Spear'],
     ['lancer', 'Epic', 'jackal-hasta', 'Jackal Hasta'],
@@ -54,8 +58,10 @@ const WEAPON_CATALOG = [
     ['lancer', 'Cursed', 'the-last-charge', 'The Last Charge'],
 
     ['archer', 'Mythic', 'crescent-of-luna', 'Crescent of Luna'],
+    ['archer', 'Divine', 'empyrean-recurve', 'Empyrean Recurve', true],
     ['archer', 'Legendary', 'bow-of-apollo', 'Bow of Apollo'],
     ['archer', 'Legendary', 'vulcans-forge-bow', "Vulcan's Forge Bow"],
+    ['archer', 'Legendary', 'bellator-bow', 'Bellator Bow', true],
     ['archer', 'Epic', 'bow-of-diana', 'Bow of Diana'],
     ['archer', 'Epic', 'aquila-bow', 'Aquila Bow'],
     ['archer', 'Epic', 'horus-bow', 'Horus Bow'],
@@ -68,13 +74,16 @@ const WEAPON_CATALOG = [
     ['archer', 'Common', 'ludus-longbow', 'Ludus Longbow'],
     ['archer', 'Divine', 'caelifer-horn-bow', 'Caelifer Horn Bow'],
     ['archer', 'Cursed', 'eagle-of-jove', 'Eagle of Jove'],
+    ['archer', 'Cursed', 'alectos-coil', "Alecto's Coil", true],
     ['archer', 'Cursed', 'bow-of-the-gods-below', 'Bow of the Gods Below'],
     ['archer', 'Mythic', 'bow-of-tartarus', 'Bow of Tartarus'],
 
     ['berserker', 'Mythic', 'nightfall', 'Nightfall'],
     ['berserker', 'Mythic', 'oath-of-the-styx', 'Oath of the Styx'],
+    ['berserker', 'Cursed', 'megaeras-grudge', "Megaera's Grudge", true],
     ['berserker', 'Legendary', 'vulcans-edge', "Vulcan's Edge"],
     ['berserker', 'Legendary', 'wings-of-victoria', 'Wings of Victoria'],
+    ['berserker', 'Legendary', 'bellator-greatsword', 'Bellator Greatsword', true],
     ['berserker', 'Epic', 'fang-of-sobek', 'Fang of Sobek'],
     ['berserker', 'Epic', 'vine-of-bacchus', 'Vine of Bacchus'],
     ['berserker', 'Rare', 'tide-cleaver', 'Tide Cleaver'],
@@ -148,16 +157,26 @@ window.initializeWeaponGallery = function (url, gallery) {
         const grid = document.createElement('div');
         grid.className = 'weapon-gallery-grid';
 
-        for (const [, tier, imageName, name] of rarityWeapons) {
+        for (const [, tier, imageName, name, isScreenshot] of rarityWeapons) {
             const card = document.createElement('article');
             card.className = 'weapon-gallery-card';
+            if (isScreenshot) card.classList.add('weapon-gallery-card-screenshot');
             card.dataset.weaponName = name.toLocaleLowerCase();
 
             const image = document.createElement('img');
-            image.src = `images/weapons/${imageName}.jpg`;
-            image.alt = `${tier} ${name}, ${weaponClass.name} ${weaponClass.weaponType}`;
+            image.src = `images/weapons/${imageName}.${isScreenshot ? 'png' : 'jpg'}`;
+            image.alt = isScreenshot
+                ? `${tier} ${name}, ${weaponClass.name} ${weaponClass.weaponType} weapon card`
+                : `${tier} ${name}, ${weaponClass.name} ${weaponClass.weaponType}`;
             image.loading = 'lazy';
             image.decoding = 'async';
+
+            card.appendChild(image);
+            if (isScreenshot) {
+                grid.appendChild(card);
+                cards.push(card);
+                continue;
+            }
 
             const caption = document.createElement('div');
             caption.className = 'weapon-gallery-caption';
@@ -167,7 +186,7 @@ window.initializeWeaponGallery = function (url, gallery) {
             const weaponName = document.createElement('h3');
             weaponName.textContent = name;
             caption.append(rarityLabel, weaponName);
-            card.append(image, caption);
+            card.appendChild(caption);
             grid.appendChild(card);
             cards.push(card);
         }
