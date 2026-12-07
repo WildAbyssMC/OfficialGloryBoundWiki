@@ -1620,10 +1620,35 @@ body {
     align-items: start;
 }
 
+.armor-single-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.armor-single-preview[hidden] {
+    display: none;
+}
+
+.armor-single-preview img {
+    display: block;
+    max-width: 100%;
+    max-height: 460px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
 .armor-slots {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 0.75rem;
+}
+
+.armor-slots[hidden] {
+    display: none;
 }
 
 .armor-slot {

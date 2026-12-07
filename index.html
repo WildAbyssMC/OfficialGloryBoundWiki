@@ -297,12 +297,7 @@
             "evolved-imperators-regalia": {
                 name: "Evolved Imperator's regalia",
                 ilvl: "Item Level 500 · 4 Pieces",
-                images: [
-                    "images/armor/Imperator Reglia-Helmet.png",
-                    "images/armor/Imperator Reglia-Chest.png",
-                    "images/armor/Imperator Reglia-Gloves.png",
-                    "images/armor/Imperator-Legs.png"
-                ],
+                preview: "images/armor/evolved-imperators-regalia.png",
                 stats: [
                     "Damage +25%",
                     "Damage to foes +28%",
@@ -312,12 +307,7 @@
             "evolved-dirae": {
                 name: "Evolved Dirae",
                 ilvl: "Item Level 500 · 4 Pieces",
-                images: [
-                    "images/armor/Dirae-Helmet.png",
-                    "images/armor/Dirae-Chest.png",
-                    "images/armor/Dirae-Gloves.png",
-                    "images/armor/Dirae-Legs.png"
-                ],
+                preview: "images/armor/evolved-dirae.png",
                 stats: [
                     "Damage +25%",
                     "Damage to foes +20%",
@@ -327,12 +317,7 @@
             "evolved-devotio": {
                 name: "Evolved Devotio",
                 ilvl: "Item Level 500 · 4 Pieces",
-                images: [
-                    "images/armor/Devotio-Helmet.png",
-                    "images/armor/Devotio-Chest.png",
-                    "images/armor/Devotio-Gloves.png",
-                    "images/armor/Devotio-Legs.png"
-                ],
+                preview: "images/armor/evolved-devotio.png",
                 stats: [
                     "Damage +25%",
                     "Damage to foes +22%",
@@ -910,6 +895,19 @@
 
             document.getElementById("armor-modal-title").textContent = entry.name;
             document.getElementById("armor-modal-meta").textContent = entry.ilvl;
+
+            const armorSlots = modal.querySelector(".armor-slots");
+            const singlePreview = modal.querySelector(".armor-single-preview");
+            const singlePreviewImage = document.getElementById("armor-single-preview-image");
+            armorSlots.hidden = Boolean(entry.preview);
+            singlePreview.hidden = !entry.preview;
+            if (entry.preview) {
+                singlePreviewImage.src = entry.preview;
+                singlePreviewImage.alt = `${entry.name} awakened armor preview`;
+            } else {
+                singlePreviewImage.removeAttribute("src");
+                singlePreviewImage.alt = "";
+            }
 
             [
                 { img: document.getElementById("armor-slot-1"), idx: 0 },
