@@ -837,6 +837,43 @@
 }
 
 /* ==========================================================
+   SKINS
+   ========================================================== */
+
+.skins-page .wiki-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1.5rem;
+}
+
+.skin-card {
+    overflow: hidden;
+}
+
+.skin-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+}
+
+.skin-card-caption {
+    padding: 1rem 1.25rem 1.25rem;
+}
+
+.skin-card-caption h3 {
+    margin: 0;
+    font-size: 1.125rem;
+}
+
+.skin-card-caption span {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: var(--color-muted-foreground);
+}
+
+/* ==========================================================
    WEAPONS
    ========================================================== */
 
